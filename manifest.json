@@ -1,0 +1,20 @@
+{
+  "name": "JP Dictionary Pro",
+  "short_name": "JP Dict",
+  "start_url": "INDEX.html",
+  "display": "standalone",
+  "background_color": "#002366",
+  "theme_color": "#002366",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
